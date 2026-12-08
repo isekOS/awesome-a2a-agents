@@ -179,6 +179,7 @@ Think of it as the "universal translator" for AI agents. Instead of each AI syst
 - [HKUDS/Auto-Deep-Research](https://github.com/hkuds/auto-deep-research) - "Your Fully-Automated Personal AI Assistant"
 - [Harbars1234/SpaceCreateAI](https://github.com/Harbars1234/SpaceCreateAI) - This repository contains the first Solana agent built with the SEND AI technology https://github.com/sendaifun/solana-agent-kit that automatically creates the agent and deploys the token. Agent will airdrop tokens once launched.
 - [HumanSignal/Adala](https://github.com/HumanSignal/Adala) - Adala: Autonomous DAta (Labeling) Agent framework
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - A2A-discoverable (`https://imbawallet.com/.well-known/agent.json`) MIT-licensed MCP servers and OpenAPI 3.0.3 for spend-only AI agent commerce (virtual Visa/Mastercard cards, 150+ country eSIMs, 20,000+ gift cards, KYT screening; zero crypto-withdrawal endpoints)
 - [InstantNeo/instantneo](https://github.com/dponcedeleonf/instantneo) - InstantNeo: Instant agents as the building blocks of intelligent systems. A Python library for creating LLM-based agents with granular control and simple composition.
 - [InternLM/lagent](https://github.com/InternLM/lagent) - A lightweight framework for building LLM-based agents
 - [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) - A collection of autonomous agents 🤖️ powered by LLM.
