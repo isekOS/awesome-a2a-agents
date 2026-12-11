@@ -402,6 +402,8 @@ Think of it as the "universal translator" for AI agents. Instead of each AI syst
 - [zilliztech/claude-context](https://github.com/zilliztech/code-context) - Code search MCP for Claude Code. Make entire codebase the context for any coding agent.
 
 
+- [Health Vietnam Medical Knowledge Agent](https://healthvietnam.com/en/ai-agent) - Public, no-auth A2A v1.0 medical search agent (JSON-RPC `SendMessage` at `https://healthvietnam.com/a2a`, [Agent Card](https://healthvietnam.com/.well-known/agent-card.json)) returning grounded evidence-based health articles and canonical HTML citations across 8 languages, plus a remote MCP server (`https://healthvietnam.com/mcp`) and OpenAPI 3.1 clinical calculators.
+
 ## Star History
 
 <a href="https://star-history.com/#isekOS/awesome-a2a-agents&Date">
