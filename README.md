@@ -400,6 +400,7 @@ Think of it as the "universal translator" for AI agents. Instead of each AI syst
 - [zachblume/autospec](https://github.com/zachblume/autospec) - Autospec is an open-source AI agent that takes a web app URL and autonomously QAs it, and saves its passing specs as E2E test code
 - [zamalali/DeepGit](https://github.com/zamalali/DeepGit) - Deep research agent to help you find the best GitHub repositories 🕵️!
 - [zilliztech/claude-context](https://github.com/zilliztech/code-context) - Code search MCP for Claude Code. Make entire codebase the context for any coding agent.
+- [staccDOTsol/holosol-adapters](https://github.com/staccDOTsol/holosol-adapters) - A2A Agent Card (`https://holosol.xyz/.well-known/agent-card.json`), Streamable HTTP MCP (`https://holosol.xyz/mcp`, `https://ftl.holosol.xyz/mcp`), and MIT-licensed CrewAI/AutoGen/LangChain adapters for 14-chain HTTP 402 (x402 v2) SuperRPC and the 10-origin Verifiable EV Arena (`https://holosol.xyz/api/x402/arena`).
 
 
 ## Star History
