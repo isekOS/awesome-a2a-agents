@@ -400,7 +400,7 @@ Think of it as the "universal translator" for AI agents. Instead of each AI syst
 - [zachblume/autospec](https://github.com/zachblume/autospec) - Autospec is an open-source AI agent that takes a web app URL and autonomously QAs it, and saves its passing specs as E2E test code
 - [zamalali/DeepGit](https://github.com/zamalali/DeepGit) - Deep research agent to help you find the best GitHub repositories 🕵️!
 - [zilliztech/claude-context](https://github.com/zilliztech/code-context) - Code search MCP for Claude Code. Make entire codebase the context for any coding agent.
-
+- [Bond Clean Brisbane A2A Agent](https://bondcleanbrisbane.com/.well-known/agent-card.json) - Public zero-auth A2A JSON-RPC agent (`https://bondcleanbrisbane.com/api/v1/a2a`) providing 2026 Greater Brisbane end-of-lease AUD cost estimation and Queensland RTA Form 14a exit inspection scope checks.
 
 ## Star History
 
