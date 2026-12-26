@@ -156,6 +156,7 @@ Think of it as the "universal translator" for AI agents. Instead of each AI syst
 	
 ### <a name="Unclassified"></a>Unclassified
 
+- [idioma/txguard](https://github.com/idioma/txguard) - Pre-sign transaction, token honeypot, and EIP-712/x402 firewall for AI agent wallets across 10 EVM chains + Solana (A2A JSON-RPC 2.0, MCP, EIP-191 signed receipts)
 - [0xAsten/nothing-agent](https://github.com/0xAsten/mb-nothing) - Cartridge Controller + Brain AI Agent + Telegram Miniapp
 - [1Panel-dev/MaxKB](https://github.com/1panel-dev/maxkb) - 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  MaxKB 是强大易用的开源企业级智能体平台。
 - [AI4Finance-Foundation/FinRobot](https://github.com/ai4finance-foundation/finrobot) - FinRobot: An Open-Source AI Agent Platform for Financial Analysis using LLMs 🚀 🚀 🚀 
