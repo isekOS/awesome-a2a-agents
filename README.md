@@ -168,6 +168,7 @@ Think of it as the "universal translator" for AI agents. Instead of each AI syst
 - [CursorTouch/Web-Navigator](https://github.com/CursorTouch/Web-Navigator) - Web-Navigator is an agent for web browsing and scraping websites.
 - [Daethyra/FreeStream](https://github.com/Daethyra/FreeStream) - Prebuilt Streamlit/LangChain Agent with Tools and Memory
 - [DannyMac180/meta-agent](https://github.com/dannymac180/meta-agent) - An agent that uses OpenAI's Agents SDK to generate new agents
+- [Deplun.AI Agent OS](https://github.com/DeplunAI/deplun-ai) - Commercial multi-model AI gateway & 100% native Agent OS uniting Deplun Ada Hub (multi-agent orchestration, 0%-markup BYOK), Deplun CloudDrive (desktop automation), and Deplun CodeCraft (live code Diff & patch verification), with A2A v1.0 Agent Card and Remote MCP 2025-03-26.
 - [Dharm3438/Healthcare-Assistant](https://github.com/Dharm3438/Healthcare-Assistant) - This smart assistant uses advanced Multi-Agent AI systems, leveraging over 10+ agents working asynchronously to perform 20+ tasks. From disease research to personalized diet and exercise plans, as well as doctor consultations and patient journeys, it brings all essential healthcare services into a single platform.
 - [DigitalProductschool/AgenticAICoach](https://github.com/DigitalProductschool/AgenticAICoach) - Developing Coaching Agents for AI Entrepreneurship
 - [Doriandarko/maestro](https://github.com/Doriandarko/maestro) - A framework for Claude Opus to intelligently orchestrate subagents.
